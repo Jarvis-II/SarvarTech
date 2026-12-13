@@ -1,0 +1,50 @@
+[
+  {
+    "width": 375,
+    "scrollWidth": 375,
+    "columns": 1,
+    "header": "column",
+    "aside": "below",
+    "featured": "auto",
+    "card": {
+      "width": 343,
+      "padding": "12px",
+      "border": "1px",
+      "margin": "0px",
+      "boxSizing": "border-box",
+      "contentWidth": 317
+    }
+  },
+  {
+    "width": 768,
+    "scrollWidth": 768,
+    "columns": 3,
+    "header": "row",
+    "aside": "below",
+    "featured": "span 2",
+    "card": {
+      "width": 226.671875,
+      "padding": "12px",
+      "border": "1px",
+      "margin": "0px",
+      "boxSizing": "border-box",
+      "contentWidth": 200.671875
+    }
+  },
+  {
+    "width": 1280,
+    "scrollWidth": 1280,
+    "columns": 3,
+    "header": "row",
+    "aside": "right",
+    "featured": "span 2",
+    "card": {
+      "width": 284.65625,
+      "padding": "12px",
+      "border": "1px",
+      "margin": "0px",
+      "boxSizing": "border-box",
+      "contentWidth": 258.65625
+    }
+  }
+]

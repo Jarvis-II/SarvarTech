@@ -1,0 +1,98 @@
+[
+  {
+    "page": "home",
+    "h1": [
+      "Өзіңе сайтехнология."
+    ],
+    "cards": 3,
+    "errors": []
+  },
+  {
+    "page": "catalog",
+    "h1": [
+      "Каталог."
+    ],
+    "cards": 12,
+    "errors": []
+  },
+  {
+    "page": "product",
+    "h1": [
+      "Sarvar Phone Pro"
+    ],
+    "cards": 3,
+    "errors": []
+  },
+  {
+    "page": "cart",
+    "h1": [
+      "Себет."
+    ],
+    "cards": 0,
+    "errors": []
+  },
+  {
+    "page": "checkout",
+    "h1": [
+      "Тапсырысты рәсімдеу."
+    ],
+    "cards": 0,
+    "errors": []
+  },
+  {
+    "page": "favorites",
+    "h1": [
+      "Таңдаулылар."
+    ],
+    "cards": 0,
+    "errors": []
+  },
+  {
+    "page": "compare",
+    "h1": [
+      "Салыстыру."
+    ],
+    "cards": 0,
+    "errors": []
+  },
+  {
+    "page": "orders",
+    "h1": [
+      "Менің тапсырыстарым."
+    ],
+    "cards": 0,
+    "errors": []
+  },
+  {
+    "page": "about",
+    "h1": [
+      "Технологияныжақындатамыз."
+    ],
+    "cards": 0,
+    "errors": []
+  },
+  {
+    "page": "contact",
+    "h1": [
+      "Байланыс."
+    ],
+    "cards": 0,
+    "errors": []
+  },
+  {
+    "page": "lab",
+    "h1": [
+      "Зертханалық жұмыс."
+    ],
+    "cards": 0,
+    "errors": []
+  },
+  {
+    "page": "dom",
+    "h1": [
+      "DOM + Fetch."
+    ],
+    "cards": 12,
+    "errors": []
+  }
+]

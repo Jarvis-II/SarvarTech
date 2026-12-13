@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="kk">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>SARVAR TECH — DOM + Fetch</title>
+        <link rel="icon" href="assets/images/mark.svg" />
+        <link rel="stylesheet" href="assets/css/base.css" />
+        <link rel="stylesheet" href="assets/css/layout.css" />
+        <script type="module" src="assets/js/dom.js"></script>
+    </head>
+    <body>
+        <header class="site-header">
+            <div class="container header-inner">
+                <a class="brand" href="index.html"><img src="assets/images/mark.svg" width="36" height="36" alt="" /><span>SARVAR<span class="brand-thin">TECH</span></span></a>
+                <nav><ul class="nav-links"><li><a href="index.html" data-label="home">Басты бет</a></li><li><a href="lab.html" data-label="lab">Зертханалық жұмыс</a></li></ul></nav>
+                <div class="header-actions"><label class="language-control"><span class="sr-only" data-label="language">Тіл</span><select id="dom-language"><option value="kk">ҚАЗ</option><option value="ru">РУС</option><option value="en">ENG</option></select></label><a class="bag-button" href="cart.html"><span data-label="cart">Себет</span> <span id="cart-count">0</span></a></div>
+            </div>
+        </header>
+        <main id="main">
+            <section class="page-title container"><span class="eyebrow">LAB 1 / VANILLA JAVASCRIPT</span><h1>DOM + Fetch<span class="title-dot">.</span></h1><p id="dom-description"></p></section>
+            <section class="container section-topless" id="catalog">
+                <div class="catalog-toolbar"><label class="search-field"><span class="sr-only" data-label="search">Іздеу</span><input id="dom-search" type="search" /></label><label class="sort-control"><span data-label="sort">Сұрыптау</span><select id="dom-sort"><option value="popular" data-label="popular">Ұсынылған</option><option value="priceLow" data-label="priceLow">Арзаны</option><option value="priceHigh" data-label="priceHigh">Қымбаты</option></select></label></div>
+                <div class="lab-status"><span id="dom-source"></span><a href="dom.html">JSON file</a><a href="dom.html?api=1">json-server :3001</a><button class="plain-button" id="reload" data-label="retry">Қайта көру</button></div>
+                <p id="dom-status" role="status" aria-live="polite"></p>
+                <!-- Карточкалар HTML-де жоқ. document.createElement() арқылы жасалады. -->
+                <div id="dom-grid" class="product-grid"></div>
+            </section>
+        </main>
+        <footer class="site-footer"><div class="container"><p>© 2026 SARVAR TECH — DOM / JSON / Fetch API</p><a href="index.html" data-label="home">Басты бет</a></div></footer>
+        <div class="toast" id="dom-toast" role="status"></div>
+    </body>
+</html>

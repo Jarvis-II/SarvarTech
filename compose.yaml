@@ -1,0 +1,39 @@
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: sarvartech
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${DOCKER_DB_PASSWORD:-sarvar_local_demo}
+    ports: ["127.0.0.1:5433:5432"]
+    volumes: ["stage2_pg:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d sarvartech"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--appendonly", "yes"]
+    ports: ["127.0.0.1:6379:6379"]
+    volumes: ["stage2_redis:/data"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  app:
+    build: .
+    environment:
+      DATABASE_URL: postgresql://postgres:${DOCKER_DB_PASSWORD:-sarvar_local_demo}@db:5432/sarvartech?schema=stage2
+      REDIS_URL: redis://redis:6379
+      DEMO_PASSWORD: ${DEMO_PASSWORD:-SarvarDemo2026!}
+      COOKIE_SECURE: "false"
+      RESERVATION_SECONDS: "900"
+    ports: ["127.0.0.1:3000:3000"]
+    depends_on:
+      db: {condition: service_healthy}
+      redis: {condition: service_healthy}
+volumes:
+  stage2_pg:
+  stage2_redis:

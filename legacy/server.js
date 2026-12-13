@@ -1,0 +1,22 @@
+import 'dotenv/config';
+import express from 'express';
+import cors from 'cors';
+import { fileURLToPath } from 'node:url';
+import { pool } from './db/pool.js';
+import { logger } from './middleware/logger.js';
+import { errorHandler } from './middleware/errorHandler.js';
+import products from './routes/products.js';
+import orders from './routes/orders.js';
+const app=express(),PORT=Number(process.env.PORT||3000);
+app.use(cors({origin:process.env.CORS_ORIGIN||'http://localhost:5173'}));
+app.use(express.json({limit:'100kb'}));
+app.use(logger);
+app.get('/api/health',async(req,res)=>{await pool.query('SELECT 1');res.json({status:'ok',db:'connected',time:new Date().toISOString()});});
+app.get('/api/about',(req,res)=>res.json({name:'SARVAR TECH',lab:6,stack:['React','Express','PostgreSQL']}));
+app.use('/api/products',products);app.use('/api/orders',orders);
+app.use('/api',(req,res)=>res.status(404).json({error:'Маршрут не найден'}));
+app.use(express.static(fileURLToPath(new URL('./site/',import.meta.url))));
+app.use((req,res)=>res.status(404).json({error:'Страница не найдена'}));
+app.use(errorHandler);
+// Local educational server only: management API has no authentication.
+app.listen(PORT,'127.0.0.1',()=>console.log(`SARVAR TECH: http://localhost:${PORT}`));

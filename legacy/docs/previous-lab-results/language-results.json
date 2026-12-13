@@ -1,0 +1,86 @@
+[
+  {
+    "page": "home",
+    "language": "ru",
+    "passed": true,
+    "errors": []
+  },
+  {
+    "page": "catalog",
+    "language": "ru",
+    "passed": true,
+    "errors": []
+  },
+  {
+    "page": "cart",
+    "language": "ru",
+    "passed": true,
+    "errors": []
+  },
+  {
+    "page": "checkout",
+    "language": "ru",
+    "passed": true,
+    "errors": []
+  },
+  {
+    "page": "contact",
+    "language": "ru",
+    "passed": true,
+    "errors": []
+  },
+  {
+    "page": "about",
+    "language": "ru",
+    "passed": true,
+    "errors": []
+  },
+  {
+    "page": "lab",
+    "language": "ru",
+    "passed": true,
+    "errors": []
+  },
+  {
+    "page": "home",
+    "language": "en",
+    "passed": true,
+    "errors": []
+  },
+  {
+    "page": "catalog",
+    "language": "en",
+    "passed": true,
+    "errors": []
+  },
+  {
+    "page": "cart",
+    "language": "en",
+    "passed": true,
+    "errors": []
+  },
+  {
+    "page": "checkout",
+    "language": "en",
+    "passed": true,
+    "errors": []
+  },
+  {
+    "page": "contact",
+    "language": "en",
+    "passed": true,
+    "errors": []
+  },
+  {
+    "page": "about",
+    "language": "en",
+    "passed": true,
+    "errors": []
+  },
+  {
+    "page": "lab",
+    "language": "en",
+    "passed": true,
+    "errors": []
+  }
+]

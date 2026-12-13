@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+__pycache__/
+tests/qa-bundle.js
+
+.env
+.env.*
+!.env.example

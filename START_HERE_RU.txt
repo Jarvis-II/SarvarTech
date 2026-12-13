@@ -1,0 +1,23 @@
+SARVAR TECH — STAGE 2
+=====================
+1. Открой папку SarvarTech_Stage2 в VS Code, не legacy.
+2. Сохрани резервную копию старой sarvartech в pgAdmin (Backup).
+3. Запусти Docker Desktop; прежнюю PostgreSQL 17 оставь включённой.
+4. CMD: copy .env.example .env
+5. В .env впиши актуальный пароль postgres вместо YOUR_PASSWORD. Ctrl+S.
+6. docker compose up -d redis
+7. docker compose exec redis redis-cli ping (должно быть PONG)
+8. npm install
+9. npm run db:setup
+10. npm run dev
+11. Открой http://localhost:3000 и http://localhost:3000/api/health.
+12. Личный кабинет (Жеке кабинет). Пароль учебных аккаунтов по умолчанию SarvarDemo2026!
+   buyer@sarvar.test       — сатып алушы
+   content@sarvar.test     — контент-менеджер
+   warehouse@sarvar.test   — қойма/тапсырыс менеджері
+13. В pgAdmin: sarvartech → Схемы → Обновить → stage2 → Таблицы.
+14. Полный сценарий, вариант Docker и ошибки: README.md.
+15. Защита на казахском: docs/DEFENSE_KK.md. SQL: docs/SQL_DEMO.sql.
+
+PowerShell: если npm.ps1 заблокирован, используй npm.cmd вместо npm.
+Платёж — только учебная симуляция. Не публикуй .env или учебные аккаунты.

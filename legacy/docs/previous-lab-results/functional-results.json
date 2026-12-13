@@ -1,0 +1,460 @@
+{
+  "method": "Chromium: real React UI; mocked JSON/email transport; no actual email sent.",
+  "results": [
+    {
+      "test": "React actually loaded",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Twelve fetched products",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Controlled search returns two phones",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Empty search state",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Ascending sort",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Language ru",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Language en",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Language kk",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Dark theme",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Cart count and persistence",
+      "passed": true,
+      "details": [
+        {
+          "id": 1,
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "test": "Favorite state",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Compare limited to three",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "No catalog exceptions",
+      "passed": true,
+      "details": []
+    },
+    {
+      "test": "Catalog 375px no horizontal overflow",
+      "passed": true,
+      "details": {
+        "width": 375,
+        "scrollWidth": 375,
+        "columns": 1,
+        "header": "column",
+        "aside": "below",
+        "featured": "auto",
+        "card": {
+          "width": 343,
+          "padding": "12px",
+          "border": "1px",
+          "margin": "0px",
+          "boxSizing": "border-box",
+          "contentWidth": 317
+        }
+      }
+    },
+    {
+      "test": "Catalog 375px delivery position",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Catalog 768px no horizontal overflow",
+      "passed": true,
+      "details": {
+        "width": 768,
+        "scrollWidth": 768,
+        "columns": 3,
+        "header": "row",
+        "aside": "below",
+        "featured": "span 2",
+        "card": {
+          "width": 226.671875,
+          "padding": "12px",
+          "border": "1px",
+          "margin": "0px",
+          "boxSizing": "border-box",
+          "contentWidth": 200.671875
+        }
+      }
+    },
+    {
+      "test": "Catalog 768px delivery position",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Catalog 1280px no horizontal overflow",
+      "passed": true,
+      "details": {
+        "width": 1280,
+        "scrollWidth": 1280,
+        "columns": 3,
+        "header": "row",
+        "aside": "right",
+        "featured": "span 2",
+        "card": {
+          "width": 284.65625,
+          "padding": "12px",
+          "border": "1px",
+          "margin": "0px",
+          "boxSizing": "border-box",
+          "contentWidth": 258.65625
+        }
+      }
+    },
+    {
+      "test": "Catalog 1280px delivery position",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "home 375px renders without overflow",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "home 1280px renders without overflow",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "cart 375px renders without overflow",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "cart 1280px renders without overflow",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "checkout 375px renders without overflow",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "checkout 1280px renders without overflow",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "favorites 375px renders without overflow",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "favorites 1280px renders without overflow",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "compare 375px renders without overflow",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "compare 1280px renders without overflow",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "orders 375px renders without overflow",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "orders 1280px renders without overflow",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "about 375px renders without overflow",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "about 1280px renders without overflow",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "contact 375px renders without overflow",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "contact 1280px renders without overflow",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "lab 375px renders without overflow",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "lab 1280px renders without overflow",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "product 375px renders without overflow",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "product 1280px renders without overflow",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "dom 375px renders without overflow",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "dom 1280px renders without overflow",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Shipping below threshold included",
+      "passed": true,
+      "details": "YOURSELECTION\nБарлығы\nТауарларсомасы\n119900₸\nЖеткізу\n2500₸\nБарлығы\n122400₸\nТапсырыстырәсімдеу\n\nБұлоқудүкені.Онлайнтөлемалынбайды."
+    },
+    {
+      "test": "Quantity increases and totals recalculate",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Remove last item gives empty state",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Email HTML5 type validation",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Number minimum ten validation",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Phone native pattern accepts +7",
+      "passed": true,
+      "details": "[+0-9\\(\\)\\s\\-]{7,25}"
+    },
+    {
+      "test": "Valid bulk form accepted by browser",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Checkout valid before accepted",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Email fixture accepted: truthful status",
+      "passed": true,
+      "details": "accepted"
+    },
+    {
+      "test": "Email fixture accepted: includes cart and receiver path",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Email fixture accepted: cart lifecycle",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Email fixture accepted: no JS exceptions",
+      "passed": true,
+      "details": []
+    },
+    {
+      "test": "Checkout valid before network",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Email fixture network: truthful status",
+      "passed": true,
+      "details": "pending"
+    },
+    {
+      "test": "Email fixture network: includes cart and receiver path",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Email fixture network: cart lifecycle",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Email fixture network: no JS exceptions",
+      "passed": true,
+      "details": []
+    },
+    {
+      "test": "Checkout valid before http522",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Email fixture http522: truthful status",
+      "passed": true,
+      "details": "pending"
+    },
+    {
+      "test": "Email fixture http522: includes cart and receiver path",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Email fixture http522: cart lifecycle",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Email fixture http522: no JS exceptions",
+      "passed": true,
+      "details": []
+    },
+    {
+      "test": "Checkout valid before activation",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Email fixture activation: truthful status",
+      "passed": true,
+      "details": "activation"
+    },
+    {
+      "test": "Email fixture activation: includes cart and receiver path",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Email fixture activation: cart lifecycle",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Email fixture activation: no JS exceptions",
+      "passed": true,
+      "details": []
+    },
+    {
+      "test": "Checkout valid before false",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Email fixture false: truthful status",
+      "passed": true,
+      "details": "pending"
+    },
+    {
+      "test": "Email fixture false: includes cart and receiver path",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Email fixture false: cart lifecycle",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Email fixture false: no JS exceptions",
+      "passed": true,
+      "details": []
+    },
+    {
+      "test": "Box model border-box 220px",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Box model content-box 256px",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Offline chatbot suggests laptops",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Chat closes with Escape",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "Fetch failure visible, not blank",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "DOM version creates twelve articles",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "DOM version updates shared cart",
+      "passed": true,
+      "details": null
+    },
+    {
+      "test": "DOM version displays fetch error",
+      "passed": true,
+      "details": null
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "name": "Sarvar Phone Pro",
+            "category": "phones",
+            "price": 389900,
+            "image": "assets/images/phone-sage.svg",
+            "color": "Sage",
+            "specs": {
+                "screen": "6.5″",
+                "memory": "256 GB",
+                "connection": "5G / Wi-Fi"
+            },
+            "description": {
+                "kk": "Күнделікті шығармашылыққа арналған үлгі смартфон. Жұмсақ жасыл реңк, үлкен экран және ықшам пішін.",
+                "ru": "Демонстрационная модель для повседневного творчества. Мягкий зелёный оттенок, большой экран и лаконичный корпус.",
+                "en": "A sample smartphone for everyday creativity. A soft sage finish, generous display and clean silhouette."
+            },
+            "featured": true
+        },
+        {
+            "id": 2,
+            "name": "Airbook 14",
+            "category": "laptops",
+            "price": 649900,
+            "image": "assets/images/laptop-silver.svg",
+            "color": "Silver",
+            "specs": {
+                "screen": "14″",
+                "memory": "16 / 512 GB",
+                "connection": "Wi-Fi / USB-C"
+            },
+            "description": {
+                "kk": "Оқуға және жұмысқа арналған жеңіл ноутбук үлгісі. Жұмыс үстелінде де, жолда да ыңғайлы.",
+                "ru": "Лёгкая демонстрационная модель для учёбы и работы. Удобный формат для рабочего стола и поездок.",
+                "en": "A light sample laptop for study and focused work. Comfortable at your desk and on the move."
+            },
+            "featured": false
+        },
+        {
+            "id": 3,
+            "name": "Sound Studio",
+            "category": "audio",
+            "price": 119900,
+            "image": "assets/images/headphones-cream.svg",
+            "color": "Cream",
+            "specs": {
+                "screen": "—",
+                "memory": "—",
+                "connection": "Bluetooth / USB-C"
+            },
+            "description": {
+                "kk": "Музыка, сабақ және жұмысқа арналған толық өлшемді құлаққап үлгісі.",
+                "ru": "Полноразмерные демонстрационные наушники для музыки, занятий и работы.",
+                "en": "Sample over-ear headphones for music, learning and work."
+            },
+            "featured": false
+        },
+        {
+            "id": 4,
+            "name": "Sarvar Phone Mini",
+            "category": "phones",
+            "price": 239900,
+            "image": "assets/images/phone-blue.svg",
+            "color": "Blue",
+            "specs": {
+                "screen": "6.1″",
+                "memory": "128 GB",
+                "connection": "5G / Wi-Fi"
+            },
+            "description": {
+                "kk": "Бір қолмен ұстауға ыңғайлы ықшам смартфон үлгісі.",
+                "ru": "Компактная демонстрационная модель, которую удобно держать одной рукой.",
+                "en": "A compact sample smartphone designed for an easy one-handed grip."
+            },
+            "featured": false
+        },
+        {
+            "id": 5,
+            "name": "Workspace Pro 16",
+            "category": "laptops",
+            "price": 849900,
+            "image": "assets/images/laptop-dark.svg",
+            "color": "Graphite",
+            "specs": {
+                "screen": "16″",
+                "memory": "32 / 1024 GB",
+                "connection": "Wi-Fi / USB-C"
+            },
+            "description": {
+                "kk": "Код жазуға, дизайн мен көптапсырмалылыққа арналған кең экранды үлгі.",
+                "ru": "Широкоформатная демонстрационная модель для кода, дизайна и многозадачности.",
+                "en": "A wide-screen sample model for code, design and multitasking."
+            },
+            "featured": false
+        },
+        {
+            "id": 6,
+            "name": "Canvas Tab",
+            "category": "tablets",
+            "price": 279900,
+            "image": "assets/images/tablet-lilac.svg",
+            "color": "Lilac",
+            "specs": {
+                "screen": "11″",
+                "memory": "256 GB",
+                "connection": "Wi-Fi / USB-C"
+            },
+            "description": {
+                "kk": "Жазба, сурет және оқуға арналған планшет үлгісі.",
+                "ru": "Демонстрационный планшет для заметок, рисунков и чтения.",
+                "en": "A sample tablet for notes, sketches and reading."
+            },
+            "featured": false
+        },
+        {
+            "id": 7,
+            "name": "Pocket Buds",
+            "category": "audio",
+            "price": 69900,
+            "image": "assets/images/earbuds.svg",
+            "color": "White",
+            "specs": {
+                "screen": "—",
+                "memory": "—",
+                "connection": "Bluetooth"
+            },
+            "description": {
+                "kk": "Күнделікті серуен мен қоңырауларға арналған шағын құлаққап үлгісі.",
+                "ru": "Компактные демонстрационные наушники для прогулок и звонков.",
+                "en": "Compact sample earbuds for walks and calls."
+            },
+            "featured": false
+        },
+        {
+            "id": 8,
+            "name": "Loop Watch",
+            "category": "wearables",
+            "price": 109900,
+            "image": "assets/images/watch.svg",
+            "color": "Graphite",
+            "specs": {
+                "screen": "1.8″",
+                "memory": "—",
+                "connection": "Bluetooth"
+            },
+            "description": {
+                "kk": "Күнделікті ырғаққа арналған смарт-сағат үлгісі.",
+                "ru": "Демонстрационные смарт-часы для повседневного ритма.",
+                "en": "A sample smartwatch for your everyday rhythm."
+            },
+            "featured": false
+        },
+        {
+            "id": 9,
+            "name": "Arc Mouse",
+            "category": "accessories",
+            "price": 29900,
+            "image": "assets/images/mouse.svg",
+            "color": "Cream",
+            "specs": {
+                "screen": "—",
+                "memory": "—",
+                "connection": "Bluetooth / USB"
+            },
+            "description": {
+                "kk": "Жұмыс үстеліне арналған минималистік сымсыз тінтуір үлгісі.",
+                "ru": "Демонстрационная беспроводная мышь для минималистичного рабочего стола.",
+                "en": "A sample wireless mouse for a considered workspace."
+            },
+            "featured": false
+        },
+        {
+            "id": 10,
+            "name": "Type Board",
+            "category": "accessories",
+            "price": 59900,
+            "image": "assets/images/keyboard.svg",
+            "color": "Cream",
+            "specs": {
+                "screen": "—",
+                "memory": "—",
+                "connection": "Bluetooth / USB-C"
+            },
+            "description": {
+                "kk": "Жазу мен бағдарламалауға арналған ықшам пернетақта үлгісі.",
+                "ru": "Компактная демонстрационная клавиатура для текста и программирования.",
+                "en": "A compact sample keyboard for writing and coding."
+            },
+            "featured": false
+        },
+        {
+            "id": 11,
+            "name": "Canvas Tab Mini",
+            "category": "tablets",
+            "price": 189900,
+            "image": "assets/images/tablet-sand.svg",
+            "color": "Sand",
+            "specs": {
+                "screen": "8.5″",
+                "memory": "128 GB",
+                "connection": "Wi-Fi / USB-C"
+            },
+            "description": {
+                "kk": "Сөмкеге жеңіл сыятын оқу планшетінің үлгісі.",
+                "ru": "Демонстрационный планшет для чтения, который удобно брать с собой.",
+                "en": "A portable sample tablet for reading anywhere."
+            },
+            "featured": false
+        },
+        {
+            "id": 12,
+            "name": "Charge Hub",
+            "category": "accessories",
+            "price": 24900,
+            "image": "assets/images/charger.svg",
+            "color": "White",
+            "specs": {
+                "screen": "—",
+                "memory": "—",
+                "connection": "USB-C / USB-A"
+            },
+            "description": {
+                "kk": "Жұмыс үстеліндегі құрылғыларға арналған қуаттағыш үлгісі.",
+                "ru": "Демонстрационный зарядный блок для устройств на рабочем столе.",
+                "en": "A sample desktop charging hub for your devices."
+            },
+            "featured": false
+        }
+    ]
+}

@@ -1,0 +1,125 @@
+generator client {
+  provider = "prisma-client"
+  output = "../generated/prisma"
+  importFileExtension = "ts"
+}
+datasource db {
+  provider = "postgresql"
+  schemas = ["stage2"]
+}
+model User {
+  id Int @id @default(autoincrement())
+  email String @unique
+  name String
+  password_hash String
+  role String @default("BUYER")
+  created_at DateTime @default(now()) @db.Timestamptz(3)
+  sessions Session[]
+  orders Order[]
+  @@map("users")
+  @@schema("stage2")
+}
+model Session {
+  token_hash String @id
+  user_id Int
+  expires_at DateTime @db.Timestamptz(3)
+  user User @relation(fields:[user_id], references:[id], onDelete:Cascade)
+  @@index([user_id])
+  @@map("sessions")
+  @@schema("stage2")
+}
+model Category {
+  id Int @id @default(autoincrement())
+  slug String @unique
+  name String
+  products Product[]
+  @@map("categories")
+  @@schema("stage2")
+}
+model Product {
+  id Int @id @default(autoincrement())
+  legacy_id Int? @unique
+  name String
+  category_id Int
+  price Int
+  stock Int @default(0)
+  image String
+  color String @default("—")
+  description Json @default("{}")
+  featured Boolean @default(false)
+  active Boolean @default(true)
+  warranty_months Int @default(12)
+  created_at DateTime @default(now()) @db.Timestamptz(3)
+  category Category @relation(fields:[category_id], references:[id])
+  specifications Specification[]
+  items OrderItem[]
+  @@index([category_id])
+  @@map("products")
+  @@schema("stage2")
+}
+model Specification {
+  id Int @id @default(autoincrement())
+  product_id Int
+  key String
+  value String
+  product Product @relation(fields:[product_id], references:[id], onDelete:Cascade)
+  @@unique([product_id,key])
+  @@map("specifications")
+  @@schema("stage2")
+}
+model Order {
+  id Int @id @default(autoincrement())
+  legacy_id Int? @unique
+  user_id Int?
+  customer_name String
+  email String
+  phone String?
+  address String?
+  status String @default("RESERVED")
+  total Int
+  expires_at DateTime? @db.Timestamptz(3)
+  payment_ref String? @unique
+  paid_at DateTime? @db.Timestamptz(3)
+  paid_hold_until DateTime? @db.Timestamptz(3)
+  delivered_at DateTime? @db.Timestamptz(3)
+  created_at DateTime @default(now()) @db.Timestamptz(3)
+  legacy_data Json?
+  user User? @relation(fields:[user_id], references:[id])
+  items OrderItem[]
+  @@index([status,expires_at])
+  @@index([user_id])
+  @@map("orders")
+  @@schema("stage2")
+}
+model OrderItem {
+  id Int @id @default(autoincrement())
+  order_id Int
+  product_id Int?
+  product_name String
+  unit_price Int
+  quantity Int
+  warranty_months Int @default(12)
+  order Order @relation(fields:[order_id], references:[id], onDelete:Cascade)
+  product Product? @relation(fields:[product_id], references:[id], onDelete:SetNull)
+  warranties Warranty[]
+  @@index([order_id])
+  @@index([product_id])
+  @@map("order_items")
+  @@schema("stage2")
+}
+model Warranty {
+  id Int @id @default(autoincrement())
+  order_item_id Int
+  serial_number String @unique
+  issued_at DateTime @db.Timestamptz(3)
+  expires_at DateTime @db.Timestamptz(3)
+  order_item OrderItem @relation(fields:[order_item_id], references:[id])
+  @@index([order_item_id])
+  @@map("warranties")
+  @@schema("stage2")
+}
+model AppMeta {
+  key String @id
+  @@map("app_meta")
+  @@schema("stage2")
+}

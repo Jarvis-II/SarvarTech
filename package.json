@@ -1,0 +1,9 @@
+{
+  "name":"sarvartech-stage2", "version":"3.0.0", "private":true, "type":"module",
+  "engines":{"node":">=22.18.0"},
+  "scripts":{
+    "db:generate":"prisma generate", "db:migrate":"prisma migrate deploy", "db:seed":"tsx scripts/seed.ts", "db:setup":"npm run db:generate && npm run db:migrate && npm run db:seed",
+    "dev":"concurrently --kill-others \"next dev --hostname 127.0.0.1\" \"tsx scripts/worker.ts\"", "build":"prisma generate && next build", "start":"concurrently --kill-others \"next start --hostname 0.0.0.0\" \"tsx scripts/worker.ts\"", "worker":"tsx scripts/worker.ts", "test":"node --test tests/unit.test.mjs", "test:e2e":"tsx tests/e2e.ts"
+  },
+  "dependencies":{"next":"~15.5.29","react":"^19.2.0","react-dom":"^19.2.0","@prisma/client":"7.10.0","@prisma/adapter-pg":"7.10.0","pg":"^8.16.3","redis":"^5.8.0","dotenv":"^16.6.1","concurrently":"^9.2.1","tsx":"^4.20.6","prisma":"7.10.0","typescript":"^5.9.3","@types/node":"^22.0.0","@types/react":"^19.0.0","@types/react-dom":"^19.0.0","@types/pg":"^8.15.0"}
+}

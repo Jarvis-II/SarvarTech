@@ -1,0 +1,62 @@
+
+> sarvartech-stage2@3.0.0 test
+> node --test tests/unit.test.mjs
+
+TAP version 13
+# Subtest: merge duplicate cart products and stable order
+ok 1 - merge duplicate cart products and stable order
+  ---
+  duration_ms: 1.627743
+  type: 'test'
+  ...
+# Subtest: reject empty cart, negative, fractional, excessive quantities
+ok 2 - reject empty cart, negative, fractional, excessive quantities
+  ---
+  duration_ms: 1.398808
+  type: 'test'
+  ...
+# Subtest: unique serial per physical unit; case insensitive
+ok 3 - unique serial per physical unit; case insensitive
+  ---
+  duration_ms: 0.437604
+  type: 'test'
+  ...
+# Subtest: serial validation rejects whitespace and special characters
+ok 4 - serial validation rejects whitespace and special characters
+  ---
+  duration_ms: 0.12319
+  type: 'test'
+  ...
+# Subtest: warranty calendar date: leap year and month boundary
+ok 5 - warranty calendar date: leap year and month boundary
+  ---
+  duration_ms: 0.705325
+  type: 'test'
+  ...
+# Subtest: 15 minutes default and invalid duration fallback
+ok 6 - 15 minutes default and invalid duration fallback
+  ---
+  duration_ms: 0.495775
+  type: 'test'
+  ...
+# Subtest: email normalization and validation
+ok 7 - email normalization and validation
+  ---
+  duration_ms: 0.575464
+  type: 'test'
+  ...
+# Subtest: numeric type checks
+ok 8 - numeric type checks
+  ---
+  duration_ms: 0.28263
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 95.24222

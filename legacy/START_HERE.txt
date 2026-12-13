@@ -1,0 +1,40 @@
+SARVAR TECH | ЛАБОРАТОРНАЯ №6 | НАЧНИТЕ ЗДЕСЬ
+================================================
+
+1. Распакуй архив и открой папку sarvar-tech в VS Code (в ней package.json).
+   НЕ открывай через Live Server.
+2. В твоём pgAdmin слева PostgreSQL 17 уже виден. Нажми правой кнопкой на «Базы данных (4)» → Создать → База данных. В поле «База данных» впиши sarvartech, владелец postgres → Сохранить. Если она уже существует, создай новую пустую (например sarvartech_lab6), и впиши её имя вместо sarvartech в .env.
+3. Открой Terminal → New Terminal в VS Code. Выполни:
+   npm install
+4. Скопируй .env.example → .env. Открой .env и вместо YOUR_PASSWORD укажи СВОЙ пароль PostgreSQL (не пароль от Windows и не мастер-пароль pgAdmin). Символ @ в пароле нужно записать как %40; остальные специальные символы тоже URL-кодировать. Не отправляй пароль.
+5. В том же терминале:
+   npm run db:init
+   Ожидаемое сообщение: Imported 12 source products / Товары перенесены.
+   В pgAdmin обнови узел Схемы → public → Таблицы.
+6. Запусти:
+   npm run dev
+   Не закрывай терминал. Открой http://localhost:3000
+   API: http://localhost:3000/api/health (ожидаем db: connected).
+   Если нужен Vite: во втором терминале npm run dev:frontend, сайт http://localhost:5173.
+7. В подвале сайта есть «Управление (Lab 6)» или открой http://localhost:3000/manager.html. Добавь пробный товар, обнови каталог, поменяй цену, удали пробный товар.
+8. Открой Контакты или форму внизу Каталога. Выбери товар, имя Тест, email demo@example.test, телефон +77011234567, количество 10, будущую дату. После отправки увидишь номер заявки. В панели смени статус на processing. Перезапусти сервер Ctrl+C, npm run dev: заявка должна остаться.
+9. В pgAdmin выбери базу sarvartech → Инструменты → Query Tool (Редактор запросов). Вставь SQL и нажми F5:
+   SELECT * FROM products;
+   SELECT * FROM orders ORDER BY id DESC;
+   Для остальных упражнений в терминале npm run db:exercises.
+10. Postman → Import → файл postman/sarvartech.postman_collection.json → коллекция → Run. 11 запросов, 19 проверок, ожидается 0 failed. После запуска зафиксируй результат. Дополнительно npm run test:api (во втором терминале).
+11. На защите покажи сайт, панель, pgAdmin, API health, Postman Runner. Ответы на вопросы — docs/LAB6_KK.md. В README добавь реальные результаты. Сделай коммит lab6 и отправь на GitHub.
+
+ЕСЛИ НЕ РАБОТАЕТ
+- npm не распознана: установи Node.js; перезапусти VS Code.
+- PowerShell запрещает npm.ps1: используй npm.cmd или Terminal → Command Prompt.
+- password authentication failed: проверь .env, логин, пароль и кодирование.
+- ECONNREFUSED 5432: проверь, что служба PostgreSQL 17 запущена (Win+R → services.msc).
+- database does not exist: проверь имя созданной БД и DATABASE_URL.
+- relation products does not exist: выполни npm run db:init в папке проекта.
+- EADDRINUSE 3000: останови предыдущий сервер (Ctrl+C в его терминале), затем перезапусти.
+- HTML открылся, но API не работает: используй адрес localhost:3000, не file:// или Live Server.
+
+Файлы: db/schema.sql — таблицы; db/pool.js — связь с PostgreSQL; db/seed.js — импорт; routes/products.js — CRUD; routes/orders.js — заявки, JOIN, статусы, розничная транзакция; middleware/errorHandler.js — ошибки; server.js — Express; src/ — React; site/ — готовая сборка; postman/ — тесты.
+
+Используй только вымышленные данные: панель локальная и без авторизации. Не публикуй .env. Никаких данных твоего компьютера архив не меняет до запуска команд.

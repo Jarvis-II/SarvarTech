@@ -1,0 +1,28 @@
+{
+  "name": "sarvar-tech-studio",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SARVAR TECH Lab 6: React, Express and PostgreSQL",
+  "scripts": {
+    "build": "node tools/build.cjs",
+    "dev": "node --watch server.js",
+    "api": "node server.js",
+    "test:bundle": "node tools/qa-bundle.cjs",
+    "start": "node server.js",
+    "db:init": "node db/seed.js",
+    "dev:frontend": "vite --config vite.config.js",
+    "test:api": "node tests/api-smoke.mjs",
+    "db:exercises": "node db/lab6-exercises.js"
+  },
+  "devDependencies": {
+    "typescript": "5.8.3",
+    "vite": "^7.0.0"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "pg": "^8.16.0",
+    "dotenv": "^16.5.0",
+    "cors": "^2.8.5"
+  }
+}
